@@ -2,10 +2,9 @@
 
 /* Body */
 
-
 /* Header */
 header{
-    background-color: #0f0f0f;
+    background-color: var(--color-black-2);
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -52,7 +51,7 @@ font-weight: 500;
 
 .navMenu-container > nav > ul > li > a:hover{
     color: var(--color-pink);
-    transition: 0.3s;   
+    transition: 0.3s;  
 }
 
 /* Botão */
@@ -79,4 +78,132 @@ font-weight: 500;
     transform: scale(1.1);
     transition: 0.3s;
     box-shadow: 0 0 8px 4px rgba(255, 60, 172, 0.775);     
+}
+
+/* Main */
+
+main{
+    background-color: var(--color-black-2);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 100px;
+    padding: 0 172px;
+}
+
+/*  */
+.mainScreen-container{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 20px;
+    height: 365px;
+    width: 549px;
+}
+
+.text-content{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 20px;
+}
+
+.mainScreen-btn-primary-start-btn{
+    background: rgba(0, 0, 0, 0);
+    color: var(--color-pink);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 12px;
+    border: 1px solid var(--color-d-gray, #ccc);
+}
+.mainScreen-btn-primary-start-btn > ul{
+    display: flex;
+    gap: 5px;
+    list-style: none;
+}
+
+.mainScreen-btn-primary-start-btn > ul > li{
+    font-family: var(--font-family-primary);
+    font-size: var(--font-body-b4);
+    font-weight: 500;
+}
+
+.text-content > h1{
+color: var(--color-white);
+font-family: var(--font-family-secondary);
+font-size: var(--font-headline-h1);
+height: 165px;
+font-weight: 600;
+}
+
+.text-content > h1 > span{
+    color: var(--color-pink);
+}
+
+.text-content > p{
+    color: var(--color-grey);
+    font-size: var(--font-body-b2);
+    font-family: var(--font-family-primary);
+}
+
+
+/* Botões da tela principal */
+
+.btns-content > .navigation-btns-content > ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btns-content > .navigation-btns-content > ul > li{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btns-content > .navigation-btns-content > ul > li > a{
+    text-decoration: none;
+    color: var(--color-white);
+    font-family: var(--font-family-primary);
+    font-size: var(--font-body-b3);
+}
+
+.mainScreen-btn-primary, .mainScreen-btn-secondary{
+    display: flex;
+    gap: 5px    ;
+    padding: 14px 24px;
+    border-radius: 10px;
+}
+
+.mainScreen-btn-primary{
+    background-color: var(--color-pink);
+}
+
+.mainScreen-btn-secondary{
+    border: 1px solid var(--color-d-gray, #ccc);
+}
+
+.mainScreen-btn-primary:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+    box-shadow: 0 0 8px 4px rgba(255, 60, 172, 0.775);     
+}
+
+.mainScreen-btn-secondary:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+/* Imagem da Tela principal */
+
+.mainScreen-image{
+    height: 526px;
+    width: 522px;
+    padding-top: 55px;
+    padding-bottom: 60px;
 }
