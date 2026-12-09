@@ -1,1 +1,82 @@
 @import url(./global.css);
+
+/* Body */
+
+
+/* Header */
+header{
+    background-color: #0f0f0f;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 185.5px;
+    gap: 200px;
+}
+
+/* Logo/Ícone */
+.cosmoTrip-icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.cosmoTrip-icon > a{
+font-family: var(--font-family-secondary);
+color: var(--color-white);
+font-size: 22px;
+text-decoration: none;
+font-weight: 500;
+}
+
+.cosmoTrip-icon > a:hover{
+    color: var(--color-pink);
+    transition: 0.3s;
+}
+
+
+/*  Menu de navegação*/
+.navMenu-container > nav > ul{
+    display: flex;  
+    gap: 40px;
+    list-style: none;
+}
+
+.navMenu-container > nav > ul > li > a{
+    font-family: var(--font-family-secondary);
+    font-size: var(--font-body-b3);
+    color: var(--color-grey);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navMenu-container > nav > ul > li > a:hover{
+    color: var(--color-pink);
+    transition: 0.3s;   
+}
+
+/* Botão */
+
+.btn-header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 24px;
+    background-color: var(--color-pink);
+    height: 40px;
+    width: 211px;
+    font-family: var(--font-family-secondary);
+    font-size: var(--font-body-b3);
+    color: var(--color-white);
+    text-decoration: none;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+.btn-header:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+    box-shadow: 0 0 8px 4px rgba(255, 60, 172, 0.775);     
+}
