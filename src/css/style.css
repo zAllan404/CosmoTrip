@@ -1,6 +1,9 @@
 @import url(./global.css);
 
 /* Body */
+span{
+    color: var(--color-pink);
+}
 
 /* Header */
 header{
@@ -206,4 +209,40 @@ font-weight: 600;
     width: 522px;
     padding-top: 55px;
     padding-bottom: 60px;
+}
+
+/* Seção de estatísticas  */
+
+.statics-section{
+    background-color: var(--color-black-1);
+    padding: 47.5px 340px;
+}
+
+.statics-contant{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 56px;
+}
+
+.static{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: var(--color-white);
+    list-style: none;
+}
+
+.static > h2{
+    font-family: var(--font-family-secondary);
+    font-size: var(--font-headline-h2);
+    font-weight: 500;
+}
+
+.static > p {
+    color: var(--color-grey);
+    font-size: var(--font-body-b2);
+    font-family: var(--font-family-primary);
 }
