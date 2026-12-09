@@ -1,0 +1,41 @@
+/* ----------- Reset do CSS ----------- */
+
+*{
+    margin: 0;
+    border: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+
+/* ----------- Variáveis ----------- */
+:root{
+
+/* ----------- Swatches ----------- */
+--color-pink: #FF3CAC;
+--color-white: #FFFFFF;
+--color-grey: #999999;
+--color-d-gray: #4D4D4D;
+--color-black-1: #0F0F0F;
+--color-black-2: #000000;
+
+/* ----------- Headline ----------- */
+--font-headline-h1: 50px;
+--font-headline-h2: 45px;
+--font-headline-h3: 27px;
+--font-headline-h4: 21px;
+
+/* ----------- Body ----------- */
+--font-body-b1: 20px;
+--font-body-b2: 18px;
+--font-body-b3: 16px;
+--font-body-b4: 14px;
+
+/* ----------- Height ----------- */
+
+--font-height-h1: 165;
+--font-height-h2: 45;
+
+/* ----------- Font-family ----------- */
+--font-family-primary: "Inter", sans-serif;
+--font-family-secondary: "Alexandria", sans-serif;
+}
